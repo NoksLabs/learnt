@@ -73,7 +73,8 @@ Learnt: ◆ Build go: atomic stock update
 ```
 
 The idea goes into your curriculum as `practicing`. It becomes `solid` once you
-use it on your own and can explain it back.
+use it on your own, recall it later without a prompt, handle an edge case and can
+explain it back.
 
 ## What you learn
 
