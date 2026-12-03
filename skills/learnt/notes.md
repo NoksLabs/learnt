@@ -49,11 +49,20 @@ Coding: AI writes
 Why: [operator's reason, from Focus or request]
 
 - [Idea, e.g. Race condition] — level: [unseen / introduced / practicing / solid]
-  Evidence: [operator's own reasoning, short; date]
+  Evidence: [operator's own reasoning, short; date; prompted / unprompted]
   Revisit: [what to re-check, only if shaky]
 ```
 
 One section per track. Ideas grow as work touches them. Level up only on operator evidence (see topics.md). Your explanation alone → max `introduced`.
+`practicing` or `solid` → 2+ separate evidence pieces, at least one unprompted; one `Evidence:` line each. Vague or half-right answer → not evidence. Record only what operator said.
+
+Operator asks for progress → show this file as plain-text map, one block per track: idea, bar, level. Bar: unseen `[---]`, introduced `[#--]`, practicing `[##-]`, solid `[###]`. Mark Revisit ideas. Nothing from memory.
+
+```text
+Concurrency
+  Race condition   [##-] practicing
+  Idempotency      [#--] introduced   revisit
+```
 
 ## journal.md
 

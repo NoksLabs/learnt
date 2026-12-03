@@ -55,4 +55,6 @@ New topic → add track to curriculum.md, same recipe, same rules.
 
 `unseen` → `introduced` (you explained) → `practicing` (operator applied with help) → `solid` (operator applied alone + teach back).
 Only operator evidence moves level past introduced. Shaky again → drop one level, add `Revisit:`.
+Move to `practicing` or `solid` → 2+ separate pieces of evidence, at least one unprompted recall (not right after you told them). `solid` also needs an edge case or adversarial question handled.
 Revisit: when task touches a tracked idea marked Revisit, ask operator to use it first before explaining.
+Spaced check: at milestones, re-check one earlier `practicing`/`solid` idea current work touches. Ask it inside the real task, in operator's system; don't announce a quiz. Miss → drop one level, add `Revisit:`. How often → Pace in teaching.md.
